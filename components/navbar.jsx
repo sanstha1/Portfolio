@@ -25,7 +25,7 @@ export default function Navbar() {
       <nav className="relative mx-auto flex w-full max-w-3xl items-center justify-between rounded-full border border-[#D4AF37]/20 bg-[#D4AF37] px-5 py-3 shadow-[0_5px_30px_rgba(212,175,55,0.12)]">
         <Link
           href="/"
-          className="text-xl font-black tracking-tighter text-blacktext-xl font-black tracking-tighter !text-black"
+          className="text-xl font-black tracking-tighter !text-black"
         >
           SS<span className="text-black">.</span>
         </Link>
@@ -35,7 +35,7 @@ export default function Navbar() {
             <Link
               key={link.name}
               href={link.href}
-              className="rounded-full px-5 py-2 text-sm font-semibold text-[#090909] transition-all duration-300 hover:bg-black/10"
+              className="rounded-full px-5 py-2 text-sm font-semibold !text-black transition-all duration-300 hover:bg-black/10"
             >
               {link.name}
             </Link>
