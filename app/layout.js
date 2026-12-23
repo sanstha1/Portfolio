@@ -1,15 +1,19 @@
+
 import "./globals.css";
 import { Bebas_Neue, Montserrat } from "next/font/google";
+import WaterEffects from "../components/watereffects";
 
 const bebasNeue = Bebas_Neue({
   weight: "400",
   subsets: ["latin"],
   variable: "--font-bebas",
+  display: "swap",
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   variable: "--font-montserrat",
+  display: "swap",
 });
 
 export const metadata = {
@@ -21,7 +25,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${bebasNeue.variable} ${montserrat.variable}`}>
-        {children}
+        <WaterEffects />
+        <div className="relative z-10">
+          {children}
+        </div>
       </body>
     </html>
   );
